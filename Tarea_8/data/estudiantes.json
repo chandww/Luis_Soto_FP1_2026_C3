@@ -1,0 +1,13 @@
+{
+	"version":	1,
+	"siguiente_id":	2,
+	"estudiantes":	[{
+			"id":	1,
+			"matricula":	"2024-0001",
+			"nombre":	"Luis Perez",
+			"carrera":	"Ingenieria de Software",
+			"correo":	"luis.perez@correo.com",
+			"telefono":	"8095559876",
+			"eliminado":	false
+		}]
+}

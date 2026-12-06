@@ -1,0 +1,8 @@
+{
+	"version":	1,
+	"dias_prestamo":	7,
+	"max_prestamos_estudiante":	3,
+	"tema":	"claro",
+	"utf8":	"auto",
+	"respaldo_automatico":	false
+}

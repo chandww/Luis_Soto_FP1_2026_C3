@@ -1,0 +1,27 @@
+{
+	"version":	1,
+	"siguiente_id":	3,
+	"prestamos":	[{
+			"id":	1,
+			"libro_id":	1,
+			"estudiante_id":	1,
+			"empleado_prestamo_id":	1,
+			"fecha_prestamo":	"2026-12-04",
+			"fecha_limite":	"2026-12-11",
+			"estado":	"DEVUELTO",
+			"fecha_devolucion":	"2026-12-04",
+			"empleado_devolucion_id":	1,
+			"es_tardia":	false
+		}, {
+			"id":	2,
+			"libro_id":	1,
+			"estudiante_id":	1,
+			"empleado_prestamo_id":	1,
+			"fecha_prestamo":	"2026-12-04",
+			"fecha_limite":	"2026-12-11",
+			"estado":	"ACTIVO",
+			"fecha_devolucion":	null,
+			"empleado_devolucion_id":	null,
+			"es_tardia":	false
+		}]
+}

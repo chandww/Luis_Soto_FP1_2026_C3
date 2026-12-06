@@ -1,0 +1,16 @@
+{
+	"version":	1,
+	"siguiente_id":	2,
+	"libros":	[{
+			"id":	1,
+			"isbn":	"9780306406157",
+			"titulo":	"Cien Anios de Soledad",
+			"autor":	"Gabriel Garcia Marquez",
+			"editorial":	"Sudamericana",
+			"anio":	1967,
+			"categoria":	"Novela",
+			"cantidad_total":	3,
+			"cantidad_disponible":	2,
+			"eliminado":	false
+		}]
+}

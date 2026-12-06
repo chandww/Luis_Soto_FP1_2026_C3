@@ -1,0 +1,13 @@
+{
+	"version":	1,
+	"siguiente_id":	2,
+	"empleados":	[{
+			"id":	1,
+			"nombre":	"Ana Torres",
+			"cedula":	"001-1234567-8",
+			"cargo":	"Bibliotecaria",
+			"correo":	"ana.torres@correo.com",
+			"telefono":	"8095551234",
+			"eliminado":	false
+		}]
+}

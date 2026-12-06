@@ -1,0 +1,53 @@
+{
+	"version":	1,
+	"siguiente_id":	7,
+	"eventos":	[{
+			"id":	1,
+			"timestamp":	"2026-12-04 10:38:10",
+			"tipo":	"ALTA",
+			"entidad":	"EMPLEADO",
+			"entidad_id":	1,
+			"empleado_id":	0,
+			"descripcion":	"Alta de empleado: Ana Torres"
+		}, {
+			"id":	2,
+			"timestamp":	"2026-12-04 10:38:14",
+			"tipo":	"ALTA",
+			"entidad":	"LIBRO",
+			"entidad_id":	1,
+			"empleado_id":	1,
+			"descripcion":	"Alta de libro: Cien Anios de Soledad"
+		}, {
+			"id":	3,
+			"timestamp":	"2026-12-04 10:38:19",
+			"tipo":	"ALTA",
+			"entidad":	"ESTUDIANTE",
+			"entidad_id":	1,
+			"empleado_id":	1,
+			"descripcion":	"Alta de estudiante: Luis Perez"
+		}, {
+			"id":	4,
+			"timestamp":	"2026-12-04 10:38:23",
+			"tipo":	"PRESTAMO",
+			"entidad":	"PRESTAMO",
+			"entidad_id":	1,
+			"empleado_id":	1,
+			"descripcion":	"Prestamo del libro 1 al estudiante 1"
+		}, {
+			"id":	5,
+			"timestamp":	"2026-12-04 10:38:26",
+			"tipo":	"DEVOLUCION",
+			"entidad":	"PRESTAMO",
+			"entidad_id":	1,
+			"empleado_id":	1,
+			"descripcion":	"Devolucion del prestamo 1"
+		}, {
+			"id":	6,
+			"timestamp":	"2026-12-04 10:40:59",
+			"tipo":	"PRESTAMO",
+			"entidad":	"PRESTAMO",
+			"entidad_id":	2,
+			"empleado_id":	1,
+			"descripcion":	"Prestamo del libro 1 al estudiante 1"
+		}]
+}

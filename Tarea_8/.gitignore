@@ -1,0 +1,44 @@
+# Builds y artefactos de compilación
+/build/
+/build-*/
+/out/
+/cmake-build-*/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+*.ilk
+*.map
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+
+# Datos temporales y respaldos de ejecución
+data/*.tmp
+data/*.bak
+data/*.corrupto-*
+data/backups/
+data/journal.json
+data/.lock
+
+# Pruebas y temporales
+/tests/tmp/
+/tmp/
+*.log
+*.tmp
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Entornos locales
+.env
+.env.*
